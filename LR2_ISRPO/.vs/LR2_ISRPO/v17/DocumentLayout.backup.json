@@ -3,15 +3,15 @@
   "WorkspaceRootPath": "C:\\Users\\ext1nger\\Documents\\LR1_Galimullin\\LR2_ISRPO\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{341A02D5-027D-4C8F-8453-A22841ED3730}|LR2_ISRPO\\LR2_ISRPO.csproj|C:\\Users\\ext1nger\\Documents\\LR1_Galimullin\\LR2_ISRPO\\lr2_isrpo\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{341A02D5-027D-4C8F-8453-A22841ED3730}|LR2_ISRPO\\LR2_ISRPO.csproj|solutionrelative:lr2_isrpo\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{341A02D5-027D-4C8F-8453-A22841ED3730}|LR2_ISRPO\\LR2_ISRPO.csproj|C:\\Users\\ext1nger\\Documents\\LR1_Galimullin\\LR2_ISRPO\\lr2_isrpo\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{341A02D5-027D-4C8F-8453-A22841ED3730}|LR2_ISRPO\\LR2_ISRPO.csproj|solutionrelative:lr2_isrpo\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{341A02D5-027D-4C8F-8453-A22841ED3730}|LR2_ISRPO\\LR2_ISRPO.csproj|c:\\users\\ext1nger\\documents\\lr1_galimullin\\lr2_isrpo\\lr2_isrpo\\newwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{341A02D5-027D-4C8F-8453-A22841ED3730}|LR2_ISRPO\\LR2_ISRPO.csproj|c:\\users\\ext1nger\\documents\\lr1_galimullin\\lr2_isrpo\\lr2_isrpo\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{341A02D5-027D-4C8F-8453-A22841ED3730}|LR2_ISRPO\\LR2_ISRPO.csproj|solutionrelative:lr2_isrpo\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{341A02D5-027D-4C8F-8453-A22841ED3730}|LR2_ISRPO\\LR2_ISRPO.csproj|C:\\Users\\ext1nger\\Documents\\LR1_Galimullin\\LR2_ISRPO\\lr2_isrpo\\newwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{341A02D5-027D-4C8F-8453-A22841ED3730}|LR2_ISRPO\\LR2_ISRPO.csproj|solutionrelative:lr2_isrpo\\newwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     }
   ],
@@ -22,7 +22,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
@@ -45,12 +45,11 @@
               "ToolTip": "C:\\Users\\ext1nger\\Documents\\LR1_Galimullin\\LR2_ISRPO\\LR2_ISRPO\\NewWindow.xaml",
               "RelativeToolTip": "LR2_ISRPO\\NewWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-03-19T10:52:03.695Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-19T10:52:03.695Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "C:\\Users\\ext1nger\\Documents\\LR1_Galimullin\\LR2_ISRPO\\LR2_ISRPO\\MainWindow.xaml",
               "RelativeDocumentMoniker": "LR2_ISRPO\\MainWindow.xaml",
@@ -62,13 +61,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "MainWindow.xaml.cs",
               "DocumentMoniker": "C:\\Users\\ext1nger\\Documents\\LR1_Galimullin\\LR2_ISRPO\\LR2_ISRPO\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "LR2_ISRPO\\MainWindow.xaml.cs",
               "ToolTip": "C:\\Users\\ext1nger\\Documents\\LR1_Galimullin\\LR2_ISRPO\\LR2_ISRPO\\MainWindow.xaml.cs",
               "RelativeToolTip": "LR2_ISRPO\\MainWindow.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABIAAAAAAAAAAAAWwCAAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-19T10:43:21.531Z",
               "EditorCaption": ""
